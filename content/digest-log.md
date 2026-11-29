@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-11-29 · 8 briefs · Ventana Black Friday/Cyber Monday (regalo gamer) + satisfying-build + rate-my-build interactivo + diferenciador playable (.schem/plugin); sin audio trending verificado hoy, audio nativo de Minecraft por defecto; posted.md y performance.md aún vacíos (sin historial que dedupear).
