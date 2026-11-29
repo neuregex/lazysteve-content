@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-11-29 · 8 briefs · crossover GTA VI (audio dominante en US/MX) + hype Minecraft Live (Ice Caves/Frozen Zombie, The Sift) + estacional Navidad + reveal de horror/suspenso + ángulo cómico "prompt flojo"
