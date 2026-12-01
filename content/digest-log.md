@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-01 · 7 briefs · ángulo navideño (aldea/castillo de hielo/taller de Santa) + POV + listicle de prompts; posted.md y performance.md aún vacíos, sin datos previos que priorizar.
