@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-02 · 8 briefs · ángulo navideño (posada/happy ghasts/árbol imposible) + hooks de contradicción + loading-reveal + parodia de reseña local; posted.md y performance.md aún vacíos, sin histórico que evitar.
