@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-02 · 8 briefs · primera corrida (posted.md y performance.md vacíos, sin histórico que priorizar); ángulo: news-jacking del reveal de la nueva dimensión "The Sift" (Minecraft Live, 26-sep-2026) + hooks outcome-first + satisfying speed-builds + diferenciador "build jugable real" (.schem/plugin).
