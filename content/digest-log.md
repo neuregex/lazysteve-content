@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-09 · 8 briefs · ángulo navideño (audio holiday confirmado en varios trackers) + evergreen "oddly satisfying" build + refuerzo hook outcome-first (build terminada en 0-2s); posted.md/performance.md aún vacíos, sin histórico que priorizar todavía.
