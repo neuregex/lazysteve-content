@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-11 · 8 briefs · outcome-first hooks + "feels illegal"/myth-busting framing de vibe-coding aplicado a Minecraft; sin audio trending verificado (SFX nativo); posted.md/performance.md aún vacíos, sin histórico que priorizar
