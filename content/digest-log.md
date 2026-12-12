@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-12 · 8 briefs · Ice Caves update newsjack + authenticity/anti-slop angle (Reali-TEA) + bold-claim AI-demo hooks + server-owner CTA; posted.md/performance.md empty, no history to build on yet
