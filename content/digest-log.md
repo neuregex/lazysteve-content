@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-12 · 8 briefs · primer digest completo (posted.md/performance.md aún vacíos); ángulo: hooks outcome-first/POV + trend navideño de diciembre + ángulo anti-"autobuild" tras backlash de OSU.ai (TSM)
