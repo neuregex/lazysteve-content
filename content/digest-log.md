@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-20 · 8 briefs · Ángulo navideño (castillo-regalo, pueblo de Santa, gingerbread, luces redstone) + 3 evergreen de diversificación (base submarina, mansión Nether, castillo flotante); posted.md y performance.md aún vacíos, sin historial que priorizar todavía.
