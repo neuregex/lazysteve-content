@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-20 · 7 briefs · Sin audios trending verificados hoy (fallback SFX nativo); ángulo del día: hype del update Ice Cave/Sift de Minecraft + diferenciador anti-AI-slop (build real/jugable, no render)
