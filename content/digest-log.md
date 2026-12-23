@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-23 · 8 briefs · ángulo navideño (audios Elf/Christmas + Jingle Bell Rock en MX) + anti-slop/autenticidad como diferenciador explícito frente al backlash de "AI slop" en TikTok; posted.md y performance.md aún sin datos, así que sin dedupe histórico todavía.
