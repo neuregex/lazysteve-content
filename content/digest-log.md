@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-24 · 8 briefs · Primera corrida (posted.md/performance.md vacíos, research puro): ángulo navideño (audio "Jingle Bell Rock Brazil remix" confirmado trending) + anti-slop (prueba de jugabilidad real .schem/WorldEdit) contra el backlash de "AI slop" en TikTok; mezcla 5 ES / 3 EN.
