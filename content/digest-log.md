@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-26 · 8 briefs · outcome-first reveal + "sigue siendo tu mundo" (jugable/exportable) vs backlash de TSM osu.ai; sin audio de nicho confirmado hoy, SFX+VO nativo Minecraft por defecto. posted.md/performance.md aún vacíos (primer digest real).
