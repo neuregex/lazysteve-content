@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-26 · 7 briefs · cierre de Navidad + arranque de Año Nuevo, anti-slop (build real/jugable) como diferenciador, posted.md y performance.md aún vacíos (primera corrida real)
