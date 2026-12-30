@@ -8,3 +8,4 @@ Format:
 `- YYYY-MM-DD · <n> briefs · <short note on the day's angle>`
 
 <!-- newest at the bottom; the agent appends below this line -->
+- 2026-12-30 · 8 briefs · fin de año/cuenta regresiva 2027, formato reto/test, nostalgia "mi primera casa", sin audio trending confirmado (Creative Center inestable) → VO + SFX nativo de Minecraft en todos
